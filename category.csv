@@ -1,0 +1,377 @@
+text,category
+кофе старбакс,food_drinks
+кофе starbucks,food_drinks
+капучино старбакс,food_drinks
+латте коста,food_drinks
+кофе шоколадница,food_drinks
+эспрессо кофейня,food_drinks
+американо макдоналдс,food_drinks
+кофе на вынос,food_drinks
+кофе с собой,food_drinks
+горячий кофе,food_drinks
+холодный кофе,food_drinks
+кофе айс,food_drinks
+фраппе старбакс,food_drinks
+кофе глясе,food_drinks
+кофе с молоком,food_drinks
+черный кофе,food_drinks
+кофе без сахара,food_drinks
+кофе двойной,food_drinks
+большой кофе,food_drinks
+маленький кофе,food_drinks
+пицца маргарита,food_drinks
+пицца пепперони,food_drinks
+пицца четыре сыра,food_drinks
+пицца додо,food_drinks
+пицца доминос,food_drinks
+пицца папа джонс,food_drinks
+пицца семейная,food_drinks
+большая пицца,food_drinks
+средняя пицца,food_drinks
+маленькая пицца,food_drinks
+пицца на дом,food_drinks
+пицца доставка,food_drinks
+пицца с грибами,food_drinks
+пицца с ананасами,food_drinks
+пицца мясная,food_drinks
+пицца вегетарианская,food_drinks
+пицца острая,food_drinks
+пицца гавайская,food_drinks
+пицца барбекю,food_drinks
+пицца цезарь,food_drinks
+бургер макдоналдс,food_drinks
+бургер кфс,food_drinks
+бургер бургер кинг,food_drinks
+чизбургер,food_drinks
+гамбургер,food_drinks
+биг мак,food_drinks
+воппер,food_drinks
+твистер кфс,food_drinks
+картошка фри,food_drinks
+наггетсы,food_drinks
+крылышки кфс,food_drinks
+роллы филадельфия,food_drinks
+роллы калифорния,food_drinks
+суши лосось,food_drinks
+суши тунец,food_drinks
+суши сет,food_drinks
+роллы доставка,food_drinks
+японская кухня,food_drinks
+китайская лапша,food_drinks
+вок лапша,food_drinks
+рамен,food_drinks
+том ям,food_drinks
+борщ столовая,food_drinks
+обед бизнес ланч,food_drinks
+ужин ресторан,food_drinks
+завтрак кафе,food_drinks
+мороженое,food_drinks
+торт,food_drinks
+пирожное,food_drinks
+шоколад,food_drinks
+конфеты,food_drinks
+печенье,food_drinks
+чипсы,food_drinks
+орехи,food_drinks
+сок,food_drinks
+вода,food_drinks
+газировка,food_drinks
+пиво,food_drinks
+вино,food_drinks
+коктейль,food_drinks
+чай,food_drinks
+молоко,food_drinks
+хлеб,food_drinks
+масло,food_drinks
+сыр,food_drinks
+колбаса,food_drinks
+мясо,food_drinks
+рыба,food_drinks
+овощи,food_drinks
+фрукты,food_drinks
+яйца,food_drinks
+крупы,food_drinks
+макароны,food_drinks
+продукты пятерочка,food_drinks
+продукты магнит,food_drinks
+продукты ашан,food_drinks
+продукты лента,food_drinks
+продукты перекресток,food_drinks
+продукты дикси,food_drinks
+такси яндекс,transport
+такси убер,transport
+такси ситимобил,transport
+такси везет,transport
+такси до дома,transport
+такси в аэропорт,transport
+такси на работу,transport
+такси ночное,transport
+такси дневное,transport
+метро проезд,transport
+метро карта,transport
+метро тройка,transport
+автобус билет,transport
+автобус проезд,transport
+троллейбус,transport
+трамвай,transport
+маршрутка,transport
+электричка,transport
+поезд билет,transport
+самолет билет,transport
+авиабилеты,transport
+поездка на дачу,transport
+бензин лукойл,car
+бензин роснефть,car
+бензин газпром,car
+бензин шелл,car
+заправка,car
+топливо,car
+дизель,car
+газ пропан,car
+мойка машины,car
+автомойка,car
+парковка,car
+платная парковка,car
+штраф гибдд,car
+страховка осаго,car
+страховка каско,car
+техосмотр,car
+ремонт машины,car
+шины,car
+масло двигателя,car
+автозапчасти,car
+кино билет,entertainment
+кино премьер,entertainment
+кино синема парк,entertainment
+кино каро,entertainment
+кино формула,entertainment
+фильм 3д,entertainment
+фильм имакс,entertainment
+попкорн кино,entertainment
+театр билет,entertainment
+опера,entertainment
+балет,entertainment
+концерт,entertainment
+музыкальный концерт,entertainment
+рок концерт,entertainment
+джаз клуб,entertainment
+стенд ап,entertainment
+комеди клаб,entertainment
+цирк,entertainment
+зоопарк,entertainment
+аквапарк,entertainment
+парк аттракционов,entertainment
+боулинг,entertainment
+бильярд,entertainment
+караоке,entertainment
+квест,entertainment
+игра steam,entertainment
+игра playstation,entertainment
+игра xbox,entertainment
+игра мобильная,entertainment
+подписка netflix,subscriptions
+подписка spotify,subscriptions
+подписка яндекс музыка,subscriptions
+подписка apple music,subscriptions
+подписка youtube premium,subscriptions
+подписка кинопоиск,subscriptions
+подписка амедиатека,subscriptions
+подписка start,subscriptions
+подписка more tv,subscriptions
+подписка office 365,subscriptions
+подписка adobe,subscriptions
+подписка figma,subscriptions
+подписка notion,subscriptions
+подписка vpn,subscriptions
+подписка облако,subscriptions
+электричество,utilities
+газ,utilities
+вода,utilities
+отопление,utilities
+интернет,utilities
+мобильная связь,utilities
+домофон,utilities
+охрана,utilities
+управляющая компания,utilities
+капремонт,utilities
+вывоз мусора,utilities
+джинсы,shopping_clothes
+футболка,shopping_clothes
+рубашка,shopping_clothes
+платье,shopping_clothes
+юбка,shopping_clothes
+брюки,shopping_clothes
+шорты,shopping_clothes
+куртка,shopping_clothes
+пальто,shopping_clothes
+свитер,shopping_clothes
+кроссовки,shopping_clothes
+ботинки,shopping_clothes
+туфли,shopping_clothes
+сапоги,shopping_clothes
+сандалии,shopping_clothes
+кепка,shopping_clothes
+шапка,shopping_clothes
+шарф,shopping_clothes
+перчатки,shopping_clothes
+носки,shopping_clothes
+белье,shopping_clothes
+купальник,shopping_clothes
+одежда зара,shopping_clothes
+одежда hm,shopping_clothes
+одежда uniqlo,shopping_clothes
+телефон,shopping_electronics
+планшет,shopping_electronics
+ноутбук,shopping_electronics
+компьютер,shopping_electronics
+наушники,shopping_electronics
+колонка,shopping_electronics
+телевизор,shopping_electronics
+холодильник,shopping_electronics
+стиральная машина,shopping_electronics
+микроволновка,shopping_electronics
+пылесос,shopping_electronics
+утюг,shopping_electronics
+фен,shopping_electronics
+зарядка,shopping_electronics
+чехол телефона,shopping_electronics
+мебель,shopping_home
+диван,shopping_home
+кровать,shopping_home
+стол,shopping_home
+стул,shopping_home
+шкаф,shopping_home
+комод,shopping_home
+полка,shopping_home
+матрас,shopping_home
+подушка,shopping_home
+одеяло,shopping_home
+постельное белье,shopping_home
+шторы,shopping_home
+ковер,shopping_home
+лампа,shopping_home
+посуда,shopping_home
+кастрюля,shopping_home
+сковородка,shopping_home
+тарелки,shopping_home
+стаканы,shopping_home
+ложки вилки,shopping_home
+моющие средства,shopping_home
+порошок,shopping_home
+мыло,shopping_home
+зубная паста,shopping_home
+шампунь,shopping_home
+стрижка,beauty
+покраска волос,beauty
+маникюр,beauty
+педикюр,beauty
+массаж,beauty
+косметолог,beauty
+парикмахерская,beauty
+салон красоты,beauty
+крем для лица,beauty
+тушь,beauty
+помада,beauty
+тональный крем,beauty
+духи,beauty
+дезодорант,beauty
+лекарства,health
+аптека,health
+витамины,health
+таблетки,health
+сироп,health
+мазь,health
+капли,health
+врач,health
+стоматолог,health
+окулист,health
+терапевт,health
+кардиолог,health
+анализы,health
+узи,health
+рентген,health
+прививка,health
+спортзал,sports
+фитнес,sports
+йога,sports
+пилатес,sports
+бассейн,sports
+теннис,sports
+футбол,sports
+баскетбол,sports
+волейбол,sports
+хоккей,sports
+лыжи,sports
+сноуборд,sports
+велосипед,sports
+ролики,sports
+самокат,sports
+тренажерный зал,sports
+персональный тренер,sports
+групповые занятия,sports
+абонемент спортзал,sports
+спортивная одежда,sports
+кроссовки для бега,sports
+гантели,sports
+протеин,sports
+отель,travel
+хостел,travel
+авиабилет,travel
+ж д билет,travel
+виза,travel
+страховка путешествие,travel
+экскурсия,travel
+гид,travel
+музей,travel
+достопримечательности,travel
+сувениры,travel
+чемодан,travel
+рюкзак,travel
+корм кота,pets
+корм собаки,pets
+ветеринар,pets
+прививки животному,pets
+игрушки питомца,pets
+лоток,pets
+наполнитель,pets
+ошейник,pets
+поводок,pets
+переноска,pets
+подарок маме,gifts
+подарок папе,gifts
+подарок другу,gifts
+подарок девушке,gifts
+подарок парню,gifts
+подарок ребенку,gifts
+цветы,gifts
+букет роз,gifts
+торт на заказ,gifts
+сертификат,gifts
+упаковка подарка,gifts
+открытка,gifts
+курсы английского,education
+курсы программирования,education
+курсы дизайна,education
+курсы маркетинга,education
+книги,education
+учебники,education
+тетради,education
+ручки,education
+карандаши,education
+репетитор,education
+вебинар,education
+онлайн курс,education
+семинар,education
+конференция,education
+банк комиссия,other
+страховка,other
+налоги,other
+штраф,other
+госпошлина,other
+нотариус,other
+юрист,other
+бухгалтер,other
+ремонт квартиры,other
+сантехник,other
+электрик,other
+клининг,other
